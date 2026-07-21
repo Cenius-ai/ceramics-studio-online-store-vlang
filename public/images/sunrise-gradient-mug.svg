@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="400" height="333">
+    <rect width="120" height="100" fill="#f5fbfe"/>
+    <rect x="40" y="35" width="40" height="50" rx="4" fill="#d4956a"/><rect x="80" y="50" width="10" height="25" rx="3" fill="none" stroke="#d4956a" stroke-width="3"/>
+    <text x="60" y="95" text-anchor="middle" font-family="Mulish,sans-serif" font-size="9" fill="#5a666a">Sunrise Gradient Mug</text>
+  </svg>

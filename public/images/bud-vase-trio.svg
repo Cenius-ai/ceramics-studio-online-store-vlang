@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="400" height="333">
+    <rect width="120" height="100" fill="#f5fbfe"/>
+    <path d="M50 85 Q55 40 60 30 Q65 40 70 85 Z" fill="#5a9e9e"/><rect x="56" y="25" width="8" height="8" rx="2" fill="#5a9e9e"/>
+    <text x="60" y="95" text-anchor="middle" font-family="Mulish,sans-serif" font-size="9" fill="#5a666a">Bud Vase Trio</text>
+  </svg>

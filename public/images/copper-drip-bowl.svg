@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="400" height="333">
+    <rect width="120" height="100" fill="#f5fbfe"/>
+    <ellipse cx="60" cy="65" rx="32" ry="20" fill="#b87351"/><ellipse cx="60" cy="65" rx="28" ry="16" fill="#b87351" opacity="0.6"/>
+    <text x="60" y="95" text-anchor="middle" font-family="Mulish,sans-serif" font-size="9" fill="#5a666a">Copper Drip Bowl</text>
+  </svg>
