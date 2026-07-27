@@ -90,7 +90,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-V application, delivered as a complete, runnable project (68 files). Top-level layout: `app/`, `components/`, `context/`, `lib/`, `prisma/`, `public/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
+V application, delivered as a complete, runnable project (55 files). Top-level layout: `app/`, `components/`, `context/`, `lib/`, `prisma/`, `public/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
