@@ -1,6 +1,7 @@
 # Ceramics Studio Online Store — production-ready V e-commerce storefront starter
 
-**Ceramics Studio Online Store** is a free, open-source e-commerce storefront built with V. A warm, organic-feeling full‑stack web store for a handmade ceramics studio. Run it locally, deploy it as a self-hosted e-commerce storefront, or [remix it on cenius.ai](https://cenius.ai/marketplace/p/ceramics-studio-online-store?ref=gh&utm_campaign=ceramics-studio-online-store-vlang) to make it your own — the whole application (code, design, seeded demo data) ships in this repository under the Apache-2.0 license.
+If you want a self-hosted e-commerce storefront without the vendor lock-in, **Ceramics Studio Online Store** is ready to run. Built with V and Apache-2.0-licensed, Ceramics Studio Online Store ships complete — one clone, one install command. A warm, organic-feeling full‑stack web store for a handmade ceramics studio. [Open Ceramics Studio Online Store on cenius.ai](https://cenius.ai/marketplace/p/ceramics-studio-online-store?ref=gh&utm_campaign=ceramics-studio-online-store-vlang) to customise it without touching a line of Ceramics Studio Online Store code.
+
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE) ![Stack](https://img.shields.io/badge/Stack-V-3b82f6) [![Built with cenius.ai](https://img.shields.io/badge/Built%20with-cenius.ai-8b5cf6)](https://cenius.ai)
 
@@ -16,7 +17,7 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 
 ![Ceramics Studio Online Store demo — e-commerce storefront built with V](.github/media/hero_flagship.gif)
 
-▶ **[Watch the full demo video](https://cenius.ai/marketplace/p/ceramics-studio-online-store?ref=gh&utm_campaign=ceramics-studio-online-store-vlang)** — the complete walkthrough, playing on the project's cenius.ai page · [MP4 file](.github/media/demo.mp4)
+▶ **[Full demo walkthrough](https://cenius.ai/marketplace/p/ceramics-studio-online-store?ref=gh&utm_campaign=ceramics-studio-online-store-vlang)** — watch it on the project page · [download MP4](.github/media/demo.mp4)
 
 ## Screenshots
 
@@ -29,6 +30,10 @@ _Local clone? See [Quick start](#quick-start) below. cenius.ai is the zero-setup
 - Shopping cart
 - Demo checkout flow
 - About the studio page
+
+## Architecture
+
+Everything runs out of the box: a V codebase (55 files). Starting up is just `./install.sh`: it installs what is needed and pre-fills the database so you have data to work with straight away. Top-level layout: `app/`, `components/`, `context/`, `lib/`, `prisma/`, `public/`. For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## Quick start
 
@@ -88,31 +93,27 @@ curl -X POST http://localhost:3000/api/checkout \
 
 _Full guide: [`USAGE.md`](USAGE.md)_
 
-## Architecture
-
-V application, delivered as a complete, runnable project (55 files). Top-level layout: `app/`, `components/`, `context/`, `lib/`, `prisma/`, `public/`. `install.sh` provisions dependencies and seeds demo data, so the app boots with something to show. Setup details live in [`INSTALL.md`](INSTALL.md).
-
 ## FAQ
 
-### What does it take to self-host Ceramics Studio Online Store?
+### What's the quickest way to self-host Ceramics Studio Online Store?
 
-`git clone` + `./install.sh` gets you a running instance — the install script provisions dependencies and demo data. Full steps live in [`INSTALL.md`](INSTALL.md); nothing external is needed to try it.
+It runs entirely on your own machine. Clone, run `./install.sh`, and follow [`INSTALL.md`](INSTALL.md) — the whole stack is in this repo, no external dependencies required.
+
+### Which technology stack does Ceramics Studio Online Store use?
+
+Ceramics Studio Online Store runs on V. This repo holds the full production source: you can inspect every part of it before deploying. Highlights include product detail page.
+
+### Can I remove the Ceramics Studio Online Store name and use my own?
+
+Absolutely. [Open it on cenius.ai](https://cenius.ai/marketplace/p/ceramics-studio-online-store?ref=gh&utm_campaign=ceramics-studio-online-store-vlang) and remix it there — platform modifications come with full rebrand and relicense rights over your derivative, so the result is entirely yours.
 
 ### Can I use Ceramics Studio Online Store in a commercial project?
 
 Yes — it ships under the Apache-2.0 license, which permits commercial use, modification and redistribution. The full text is in [LICENSE](LICENSE).
 
-### Can I rebrand or white-label Ceramics Studio Online Store?
-
-Absolutely. [Open it on cenius.ai](https://cenius.ai/marketplace/p/ceramics-studio-online-store?ref=gh&utm_campaign=ceramics-studio-online-store-vlang) and remix it there — platform modifications come with full rebrand and relicense rights over your derivative, so the result is entirely yours.
-
 ### Can I change Ceramics Studio Online Store without writing code?
 
 Open it on [cenius.ai](https://cenius.ai/marketplace/p/ceramics-studio-online-store?ref=gh&utm_campaign=ceramics-studio-online-store-vlang) and describe the changes you want in plain English — the platform modifies the app and gives you a new, downloadable build.
-
-### Which technology stack does Ceramics Studio Online Store use?
-
-The app is built with V. What you see in this repo is the full production source, demo data included. Highlights include product detail page.
 
 ## License & rebranding
 
